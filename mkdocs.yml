@@ -31,7 +31,7 @@ nav:
   - Tema 1:
       - Tema 1 - Introducción: tema1/index.md
       - Concepto de sostenibilidad y marcos internacionales: tema1/sesion-01.md
-  
+      - Relación ODS con Agenda 2030: tema1/sesion-02.md  
 
 markdown_extensions:
   - md_in_html
